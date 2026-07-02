@@ -1,0 +1,13 @@
+- [x] Create Zustand store (`src/lib/store.ts`) for game state
+- [x] Define board state (8x8 grid or array of pieces)
+- [x] Track current turn (White vs. Black)
+- [x] Manage selected pieces and valid move highlights
+- [x] Implement core chess validation rules (`src/lib/chess/logic.ts`)
+- [x] Piece-specific movement logic (Pawn, Knight, Bishop, Rook, Queen, King)
+- [x] Collision detection (cannot move through other pieces unless Knight)
+- [x] Move execution logic (updating board state)
+- [x] Setup main R3F `<Canvas>` (`src/components/game/GameCanvas.tsx`)
+- [x] Add basic scene lighting and camera controls
+- [x] Render 8x8 checkered board (`src/components/game/Board3D.tsx`)
+- [x] Render 3D meshes for chess pieces (`src/components/game/Piece3D.tsx`)
+- [x] Handle click events on tiles and pieces for selection and movement

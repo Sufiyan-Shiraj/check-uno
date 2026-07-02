@@ -1,0 +1,11 @@
+- `[x]` Define Card types in `src/lib/chess/types.ts`
+- `[x]` Implement Card utilities in `src/lib/chess/cardEngine.ts` (deck creation, draw limits, color validations)
+- `[x]` Integrate Cards into Zustand store (`src/lib/store/gameStore.ts`)
+  - `[x]` Initialize player hands (drawing 5 cards each at start)
+  - `[x]` Implement `playCard()` and resolve specific effects (Skip, Reverse, Draw Two, Wilds)
+  - `[x]` Set up the 3-second Reverse reaction countdown loop
+  - `[x]` Wire turn constraints (Card played $\leftrightarrow$ Chess move constraints)
+- `[x]` Build poker-style 2D HUD card hand overlay (`src/components/ui/CardHand.tsx`)
+- `[x]` Build reaction timer countdown warning overlay (`src/components/ui/ReactionOverlay.tsx`)
+- `[x]` Update main layout in `src/app/page.tsx` to render hands and timers
+- `[x]` Write Card unit tests in `src/lib/chess/card.test.ts` and verify with Vitest
